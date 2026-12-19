@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Test artifacts
+test-results/
+*.spec.js
+
+# IDE
+.vscode/
+.venv/
+
+# Build/staging
+.push-staging/
+
+# Package files (if not needed)
+package-lock.json
+package.json
+
+# OS
+.DS_Store
+Thumbs.db
