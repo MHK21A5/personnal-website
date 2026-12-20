@@ -130,7 +130,7 @@
   const projects = [
     {
       name: 'Assess', folder: 'assets/', logo: 'optimized/assess-logo-680.webp',
-      accent: [237, 0, 37], mark: 'assess-mark-dark.svg', logoPadding: '0',
+      accent: [237, 0, 37], mark: '/assets/assess-mark-dark.svg', markWidth: '1.4em', markHeight: '1em', markSize: 'contain',
       github: '',
       scrollStack: false,
       descriptor: 'AI-powered learning assessment platform',
@@ -150,7 +150,7 @@
     },
     {
       name: 'Techalu+', folder: 'assets/techalu/', logo: '../optimized/logo-680.webp',
-      accent: [240, 174, 20], markWidth: '1.4em', markHeight: '.74em', markPosition: '46% 94%', markSize: '188% auto',
+      accent: [240, 174, 20], mark: '/assets/marks/techalu-mark.png', markWidth: '1.4em', markHeight: '1em', markSize: 'contain',
       github: 'https://github.com/MHK21A5/platforme-de-recrutement-devops',
       descriptor: 'Technical recruitment platform',
       summary: 'Recruiters can post jobs, screen CVs and schedule interviews from each application.',
@@ -186,8 +186,8 @@
       ]
     },
     {
-      name: 'GiveCircle', folder: 'assets/givecircle/', logo: '../optimized/givecircle-openstack-logo-680.webp', mark: '../optimized/givecircle-logo-mark-160.webp',
-      accent: [21, 109, 88], markWidth: '1.15em', markHeight: '1.15em', markPosition: '46% 35%', markSize: '200% auto',
+      name: 'GiveCircle', folder: 'assets/givecircle/', logo: '../optimized/givecircle-openstack-logo-680.webp', mark: '/assets/marks/givecircle-mark.png',
+      accent: [21, 109, 88], markWidth: '1.15em', markHeight: '1.15em', markSize: 'contain',
       descriptor: 'Community donations and delivery platform',
       summary: 'A donation platform connecting communities, donors, associations and delivery teams, backed by an OpenStack and Kubernetes infrastructure.',
       highlights: [
@@ -236,8 +236,8 @@
     null,
     {
       name: 'AURUM', folder: 'assets/aurum/', logo: 'aurum-logo-black.svg',
-      mark: 'aurum-logo.svg', markWidth: '1em', markHeight: '1em',
-      markPosition: '0% 50%', markSize: '487% auto', markVerticalAlign: '-.12em',
+      mark: '/assets/marks/aurum-mark.png', markWidth: '1.6em', markHeight: '1em',
+      markPosition: 'center', markSize: 'contain', markVerticalAlign: '-.12em',
       accent: [255, 208, 86], logoAspect: '4.87 / 1',
       descriptor: 'Gold · Crypto · Machine learning',
       summary: 'Analyze gold and cryptocurrency markets, compare machine learning forecasts, and track portfolio performance in one intelligent financial platform.',
@@ -286,8 +286,8 @@
     },
     {
       name: 'CommonGround', folder: 'assets/commonground/', logo: '../optimized/commonground-logo-680.webp',
-      mark: '../optimized/commonground-back-logo-128.webp', markWidth: '1.15em', markHeight: '1em',
-      markPosition: '50% 35%', markSize: '200% auto', markVerticalAlign: '-.13em',
+      mark: '/assets/marks/commonground-mark.png', markWidth: '1.15em', markHeight: '1em',
+      markPosition: 'center', markSize: 'contain', markVerticalAlign: '-.13em',
       accent: [235, 24, 55], logoAspect: '1 / 1',
       descriptor: 'Stay. Share. Go.',
       summary: 'A community marketplace for stays, tools, local services, and shared rides.',
@@ -311,7 +311,7 @@
       ]
     },
     {
-      name: 'AgentShield', folder: 'assets/', logo: 'optimized/agentshield-logo-720.webp',
+      name: 'AgentShield', folder: 'assets/agentshield/', logo: '../agentshield-card-logo.webp', mark: '/assets/marks/agentshield-shield.png', markWidth: '1.03em', markHeight: '1.2em', markSize: 'contain', logoAlt: 'AgentShield logo',
       accent: [0, 174, 239], logoAspect: '1 / 1',
       github: 'https://github.com/MHK21A5/aiagentstack-hakathon',
       descriptor: 'Human-in-the-loop AI agent security',
@@ -323,11 +323,28 @@
       ],
       stack: ['Python', 'FastAPI', 'React', 'Kubernetes', 'MCP'],
       note: 'Agent Stack 48 · AI agents · Kubernetes',
-      screens: [['agentshield-demo-poster.jpg', 'AgentShield demo preview']]
+      screens: [
+        ['01.png', 'AgentShield control center', '2 / 1'],
+        ['02.png', 'Advisory council and pending approval', '2 / 1'],
+        ['03.png', 'Cluster state and rollout progress', '2 / 1'],
+        ['04.png', 'Cluster pods and RBAC isolation', '2 / 1'],
+        ['05.png', 'Bounded pod logs', '2 / 1'],
+        ['06.png', 'Alert manager overview', '2 / 1'],
+        ['07.png', 'Active alerts and incident triage', '2 / 1'],
+        ['08.png', 'Execution contract', '2 / 1'],
+        ['09.png', 'Execution contract details', '2 / 1'],
+        ['10.png', 'Pending approvals', '2 / 1'],
+        ['11.png', 'Audit log', '2 / 1'],
+        ['12.png', 'Audit event verification proof', '2 / 1'],
+        ['13.png', 'MCP gateway policy', '2 / 1'],
+        ['14.png', 'Typed MCP tool catalog', '2 / 1'],
+        ['15.png', 'Explicit block rules', '2 / 1'],
+        ['16.png', 'AgentShield operator sign-in', '2 / 1']
+      ]
     },
     {
-      name: 'TILI', folder: 'assets/', logoText: 'TILI', mark: 'optimized/tili-logo-640.webp',
-      accent: [230, 0, 43],
+      name: 'TILI', folder: 'assets/', logo: 'tili-logo.webp', logoAlt: 'TILI by MARATECH logo', logoAspect: '2581 / 250', mark: '/assets/optimized/tili-logo-640.webp', markWidth: '2.5em', markHeight: '1em', markSize: 'contain',
+      accent: [21, 175, 205], accentHover: [20, 155, 180], edgeLight: [56, 190, 215], buttonInk: '#1b2333',
       github: 'https://github.com/ntpersonal/hackathon2',
       descriptor: 'Internal management platform',
       summary: 'A collaboration platform for the Tunisia Inclusive Labor Institute, bringing teams, projects, tasks and documents together.',
@@ -339,26 +356,25 @@
       stack: ['React · TypeScript', 'Material UI', 'Node.js · Express', 'MySQL', 'JWT'],
       note: 'Built during a 42-hour hackathon',
       screens: [
-        ['01-project-manager-dashboard.png', 'Project manager dashboard', '16 / 9'],
-        ['02-projects.png', 'Projects list', '16 / 9'],
-        ['03-project-tasks.png', 'Project tasks', '16 / 9'],
-        ['04-scrum-board.png', 'Scrum board', '16 / 9'],
-        ['05-team-management.png', 'Team management', '16 / 9'],
-        ['06-documents.png', 'Documents', '16 / 9'],
-        ['07-meetings.png', 'Meetings', '16 / 9'],
-        ['08-calendar.png', 'Calendar', '16 / 9'],
-        ['09-events.png', 'Events', '16 / 9'],
-        ['10-profile.png', 'Profile', '16 / 9'],
-        ['11-member-dashboard.png', 'Member dashboard', '16 / 9'],
-        ['12-sign-in.png', 'Sign in', '16 / 9'],
-        ['13-meeting-list.png', 'Meeting list', '16 / 9'],
-        ['14-video-meeting-room.png', 'Video meeting room', '16 / 9'],
-        ['15-voice-control.png', 'Voice control', '16 / 9'],
-        ['16-text-to-speech.png', 'Text to speech', '16 / 9']
+        ['12-sign-in.png', 'Sign in', '16 / 10'],
+        ['11-member-dashboard.png', 'Member dashboard', '16 / 10'],
+        ['02-projects.png', 'Projects list', '16 / 10'],
+        ['03-project-tasks.png', 'Project tasks', '16 / 10'],
+        ['04-scrum-board.png', 'Scrum board', '16 / 10'],
+        ['05-team-management.png', 'Team management', '16 / 10'],
+        ['06-documents.png', 'Documents', '16 / 10'],
+        ['13-meeting-list.png', 'Meeting list', '16 / 10'],
+        ['07-meetings.png', 'Meetings', '16 / 10'],
+        ['14-video-meeting-room.png', 'Video meeting room', '16 / 10'],
+        ['08-calendar.png', 'Calendar', '16 / 10'],
+        ['09-events.png', 'Events', '16 / 10'],
+        ['15-voice-control.png', 'Voice control', '16 / 10'],
+        ['16-text-to-speech.png', 'Text to speech', '16 / 10'],
+        ['10-profile.png', 'Profile', '16 / 10']
       ]
     },
     {
-      name: 'IrisV2', folder: 'assets/irisv2/', logo: 'mains-attentives-logo.png', mark: 'mains-attentives-logo.png',
+      name: 'IrisV2', folder: 'assets/irisv2/', logo: 'mains-attentives-logo.png', mark: '/assets/irisv2/mains-attentives-logo.png', markWidth: '1.45em', markHeight: '1em', markSize: 'contain',
       logoAlt: 'Mains Attentives logo', accent: [54, 87, 174], logoAspect: '250 / 108',
       github: 'https://github.com/MHK21A5/IrisV2-main',
       descriptor: 'Mains Attentives · Management platform',
@@ -422,6 +438,11 @@
     const name = card.querySelector('h3')?.textContent || 'Team member';
     const role = card.querySelector('p')?.textContent || '';
     const project = alignedProjects[index];
+    if (project?.name === 'Sportify') {
+      card.hidden = true;
+      card.setAttribute('aria-hidden', 'true');
+      return;
+    }
     const cardTitle = project?.name || name;
     const flip = document.createElement('div');
     flip.className = 'crew__flip';
@@ -435,14 +456,22 @@
       front.classList.add('crew__face--project');
       const logo = project.logoText ? document.createElement('div') : document.createElement('img');
       logo.className = project.logoText ? 'crew__project-logo crew__project-wordmark' : 'crew__project-logo';
+      const logoStage = document.createElement('div');
+      logoStage.className = 'crew__project-logo-stage';
+      logoStage.append(logo);
       const rgb = project.accent;
       const linear = rgb.map(v => v <= 10 ? v / 3294.6 : ((v / 255 + .055) / 1.055) ** 2.4);
       const luminance = .2126 * linear[0] + .7152 * linear[1] + .0722 * linear[2];
-      card.style.setProperty('--button-ink', luminance > .179 ? '#000' : '#fff');
+      card.style.setProperty('--button-ink', project.buttonInk || (luminance > .179 ? '#000' : '#fff'));
       card.style.setProperty('--edge-base', rgb.join(' '));
       card.style.setProperty('--edge-light', rgb.map(v => Math.min(255, v + 28)).join(' '));
-      card.dataset.mark = `url("${project.folder}${project.mark || project.logo}")`;
-      marks.observe(card);
+      if (project.edgeLight) card.style.setProperty('--edge-light', project.edgeLight.join(' '));
+      if (project.accentHover) card.style.setProperty('--accent-hover', project.accentHover.join(' '));
+      if (project.mark) {
+        const markUrl = project.mark && project.mark.startsWith('/') ? project.mark : project.folder + project.mark;
+        card.dataset.mark = `url("${markUrl}")`;
+        marks.observe(card);
+      }
       if (project.logoPadding) card.style.setProperty('--logo-padding', project.logoPadding);
       if (project.logoAspect) card.style.setProperty('--logo-aspect', project.logoAspect);
       if (project.markWidth) card.style.setProperty('--mark-width', project.markWidth);
@@ -462,7 +491,7 @@
       const descriptor = document.createElement('p');
       descriptor.className = 'crew__project-descriptor';
       descriptor.textContent = project.descriptor;
-      front.append(logo, descriptor);
+      front.append(logoStage, descriptor);
     }
     const backName = document.createElement('h3');
     backName.className = 'm-text-5';
@@ -499,6 +528,8 @@
       dialog.classList.toggle('people-gallery--givecircle', project?.name === 'GiveCircle');
       dialog.classList.toggle('people-gallery--irisv2', project?.name === 'IrisV2');
       dialog.style.setProperty('--edge-base', project ? project.accent.join(' ') : '237 0 37');
+      dialog.style.setProperty('--edge-light', project?.edgeLight ? project.edgeLight.join(' ') : '255 38 68');
+      dialog.style.setProperty('--accent-hover', project?.accentHover ? project.accentHover.join(' ') : '');
       const githubLink = dialog.querySelector('.people-gallery__github');
       githubLink.href = project?.github || '#';
       githubLink.hidden = !project?.github;

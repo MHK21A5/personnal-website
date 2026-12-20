@@ -1,0 +1,12 @@
+01-project-manager-dashboard.png /chefprojet
+02-projects.png /chefprojet/projects
+03-project-tasks.png /chefprojet/tasks
+04-scrum-board.png /chefprojet/scrumboard
+05-team-management.png /chefprojet/team
+06-documents.png /chefprojet/documents
+07-meetings.png /chefprojet/meetings
+08-calendar.png /chefprojet/calendar
+09-events.png /chefprojet/events
+10-profile.png /chefprojet/profile
+11-member-dashboard.png /membre
+12-sign-in.png /sign-in

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 292 60" width="292" height="60" role="img" aria-label="Aurum">
+<path fill="#ffd056" d="M1 51 30 3 38 16 17 51Z M24 51 42 23 59 51 43 51 41 46 36 51Z"/>
+<g fill="#000" fill-rule="evenodd">
+<path d="M72 51 88 9H99L115 51H104L101 42H86L83 51ZM89 34H98L93.5 20Z"/>
+<path id="u" d="M119 9H129V34Q129 43 137 43T145 34V9H155V35Q155 52 137 52T119 35Z"/>
+<path d="M164 51V9H182Q199 9 199 23Q199 33 190 36L201 51H189L180 38H174V51ZM174 29H182Q189 29 189 23T182 17H174Z"/>
+<use href="#u" x="87"/>
+<path d="M251 51V9H261L271 26 281 9H291V51H281V26L271 42 261 26V51Z"/>
+</g></svg>
+

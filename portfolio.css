@@ -115,7 +115,7 @@ a.m-link { text-decoration-color: var(--portfolio-accent); text-decoration-thick
 #crew .crew__card:nth-child(6) .crew__face--back:has(.crew__project-highlights) h3::before,
 #crew .crew__card:nth-child(7) .crew__face--back:has(.crew__project-highlights) h3::before,
 #crew .crew__card:nth-child(8) .crew__face--back:has(.crew__project-highlights) h3::before,
-#crew .crew__card:nth-child(9) .crew__face--back:has(.crew__project-highlights) h3::before { mix-blend-mode: screen; }
+#crew .crew__card:nth-child(9) .crew__face--back:has(.crew__project-highlights) h3::before { mix-blend-mode: normal; }
 #crew .crew__face--back:has(.crew__project-highlights) h3 { padding-right: 25px; font-family: var(--font-2); font-size: clamp(28px, 3vw, 38px); font-weight: 700; line-height: 1; letter-spacing: -.035em; text-transform: none; }
 #crew .crew__face--back:has(.crew__project-highlights) > p.m-text-7 { max-width: 42ch; color: rgb(255 255 255 / 78%); font-family: var(--font-2); font-size: clamp(13px, 1.1vw, 15px); line-height: 1.5; }
 #crew .crew__project-label { margin-top: 4px; color: rgb(var(--edge-base, 237 0 37)); font-family: var(--font-2); font-size: 10px; letter-spacing: .14em; }

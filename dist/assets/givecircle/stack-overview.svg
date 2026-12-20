@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <rect width="1200" height="620" fill="#fffaf6"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <g font-size="23" font-weight="700" fill="#fff">
+      <rect x="20" y="35" width="275" height="68" rx="8" fill="#2448b6"/><text x="157" y="77">🏗 Infrastructure</text>
+      <rect x="315" y="35" width="275" height="68" rx="8" fill="#692add"/><text x="452" y="77">⚙ Automation</text>
+      <rect x="610" y="35" width="275" height="68" rx="8" fill="#0878aa"/><text x="747" y="77">🐳 Deployment</text>
+      <rect x="905" y="35" width="275" height="68" rx="8" fill="#078892"/><text x="1042" y="77">▣ Application</text>
+    </g>
+    <g font-size="22" fill="#172033">
+      <g fill="#2448b6"><rect x="20" y="120" width="275" height="60" fill="#2448b6"/><text x="157" y="159" fill="white" font-weight="700">OpenStack</text></g>
+      <text x="157" y="228">KVM Hypervisor</text><text x="157" y="298">Heat (IaC)</text><text x="157" y="368">Swift + Cinder</text><text x="157" y="438">Floating IPs</text>
+      <g fill="#692add"><rect x="315" y="120" width="275" height="60" fill="#692add"/><text x="452" y="159" fill="white" font-weight="700">Ansible</text></g>
+      <text x="452" y="228">SSH Agentless</text><text x="452" y="298">Playbooks</text><text x="452" y="368">Auto-provisioning</text><text x="452" y="438">Config Mgmt</text>
+      <g fill="#0878aa"><rect x="610" y="120" width="275" height="60" fill="#0878aa"/><text x="747" y="159" fill="white" font-weight="700">Docker</text></g>
+      <text x="747" y="228">Kubernetes</text><text x="747" y="298">Auto-scaling</text><text x="747" y="368">Self-healing</text><text x="747" y="438">Load Balancing</text>
+      <g fill="#078892"><rect x="905" y="120" width="275" height="60" fill="#078892"/><text x="1042" y="159" fill="white" font-weight="700">Spring Boot</text></g>
+      <text x="1042" y="228">Angular 21</text><text x="1042" y="298">MySQL</text><text x="1042" y="368">Tailwind CSS</text><text x="1042" y="438">JWT Security</text>
+    </g>
+    <g fill="none" stroke-width="2">
+      <path d="M20 185h275v280H20z" stroke="#2448b6"/><path d="M315 185h275v280H315z" stroke="#692add"/>
+      <path d="M610 185h275v280H610z" stroke="#0878aa"/><path d="M905 185h275v280H905z" stroke="#078892"/>
+    </g>
+    <rect x="35" y="510" width="1130" height="66" rx="30" fill="#fff3ca"/>
+    <text x="600" y="551" font-size="22" font-weight="700" fill="#172033">📊 Monitoring: Prometheus · real-time metrics  +  Grafana · dashboards and alerts</text>
+  </g>
+</svg>

@@ -18,3 +18,11 @@ package-lock.json
 # OS
 .DS_Store
 Thumbs.db
+node_modules/
+originals-backup/
+mark-check/
+test-results/
+playwright-report/
+scripts/crop-results.json
+.venv/
+.env
