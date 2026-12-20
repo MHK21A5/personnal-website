@@ -338,7 +338,24 @@
       ],
       stack: ['React · TypeScript', 'Material UI', 'Node.js · Express', 'MySQL', 'JWT'],
       note: 'Built during a 42-hour hackathon',
-      screens: [['tili-logo.png', 'TILI project identity']]
+      screens: [
+        ['01-project-manager-dashboard.png', 'Project manager dashboard', '16 / 9'],
+        ['02-projects.png', 'Projects list', '16 / 9'],
+        ['03-project-tasks.png', 'Project tasks', '16 / 9'],
+        ['04-scrum-board.png', 'Scrum board', '16 / 9'],
+        ['05-team-management.png', 'Team management', '16 / 9'],
+        ['06-documents.png', 'Documents', '16 / 9'],
+        ['07-meetings.png', 'Meetings', '16 / 9'],
+        ['08-calendar.png', 'Calendar', '16 / 9'],
+        ['09-events.png', 'Events', '16 / 9'],
+        ['10-profile.png', 'Profile', '16 / 9'],
+        ['11-member-dashboard.png', 'Member dashboard', '16 / 9'],
+        ['12-sign-in.png', 'Sign in', '16 / 9'],
+        ['13-meeting-list.png', 'Meeting list', '16 / 9'],
+        ['14-video-meeting-room.png', 'Video meeting room', '16 / 9'],
+        ['15-voice-control.png', 'Voice control', '16 / 9'],
+        ['16-text-to-speech.png', 'Text to speech', '16 / 9']
+      ]
     },
     {
       name: 'IrisV2', folder: 'assets/irisv2/', logo: 'mains-attentives-logo.png', mark: 'mains-attentives-logo.png',
